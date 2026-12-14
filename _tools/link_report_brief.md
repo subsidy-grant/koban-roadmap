@@ -1,59 +1,17 @@
 # リンク確認レポート
 
-- 確認時刻：**2026-12-07 14:34**（JST）
+- 確認時刻：**2026-12-14 20:53**（JST）
 - 確認したURL：**1166件**
 - 出所：各URLへの実アクセス（HEAD、拒否された場合のみGET）
 
 ## 集計
 
-🔴 リンク切れ（要修正） **27件**／🔴 前は開けたのに開けなくなった（要修正） **1件**／🔴 ファイルの種類が変わった（要確認） **1件**／🟡 自動確認を拒否（目視が要る） **2件**／✅ 変化なし **1135件**
+🔴 リンク切れ（要修正） **13件**／🔴 前は開けたのに開けなくなった（要修正） **1件**／🔴 ファイルの種類が変わった（要確認） **1件**／🟠 中身が差し替わった可能性（最新版か確認） **11件**／🟡 自動確認を拒否（目視が要る） **4件**／🟡 接続できない（目視が要る） **7件**／✅ 変化なし **1129件**
 
 ## 🔴 リンク切れ（要修正）
 
 - **綾瀬市中小企業強靭化推進補助金／【三次公募】R8強靭化推進補助金 手引き（公募要領）**
   - https://www.city.ayase.kanagawa.jp/material/files/group/27/daisanjikyoujinkakouboyouryou.pdf
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／戸田市DX推進補助金／戸田市 公式ページ**
-  - https://www.city.toda.saitama.jp/soshiki/214/keizai-dxhojyo.html
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／補助事業等実績報告書内訳調書**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/54854.docx
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／1.交付申請時 記入例**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/66826.pdf
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／1.交付申請時 記入例**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/73666.pdf
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／経営計画書兼補助対象事業計画書、経費明細表**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/73669.pdf
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／2026年度（令和8年度）DX推進補助金チラシ**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/78757.pdf
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／経営計画書兼補助対象事業計画書**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/79249.doc
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／口座振込払依頼書（法人）**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/79815.docx
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／口座振込払依頼書（個人）**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/79816.docx
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／口座振込払依頼書（記入例）（法人・個人事業主）**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/79817.pdf
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／補助金等交付申請書**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/80676.docx
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／補助事業等実績報告書**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/80678.docx
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／1.交付申請時 記入例**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/80680.pdf
-  - HTTP 404（ページが無い）
-- **戸田市DX推進補助金／&nbsp;経費明細表**
-  - https://www.city.toda.saitama.jp/uploaded/attachment/81664.xlsx
   - HTTP 404（ページが無い）
 - **所沢市都市型産業等育成補助金／周知用チラシ**
   - https://www.city.tokorozawa.saitama.jp/kurashi/shigotojyoho/sangyo/kogyo/toshigatasangyo.files/R8chirashi_zenki.pdf
@@ -104,14 +62,80 @@
   - https://kanko-jinzai.go.jp/wp-content/uploads/2026/06/R8_tokutei_shisetsu.pdf
   - PDF のはずが Content-Type が text/html
 
+## 🟠 中身が差し替わった可能性（最新版か確認）
+
+- **戸田市DX推進補助金／補助事業等実績報告書内訳調書**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/54854.docx
+  - サイズが 16775 → 14315 に変化（差し替えの可能性）
+- **戸田市DX推進補助金／1.交付申請時 記入例**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/66826.pdf
+  - サイズが 16775 → 186534 に変化（差し替えの可能性）
+- **戸田市DX推進補助金／1.交付申請時 記入例**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/73666.pdf
+  - サイズが 16775 → 338957 に変化（差し替えの可能性）
+- **戸田市DX推進補助金／経営計画書兼補助対象事業計画書、経費明細表**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/73669.pdf
+  - サイズが 16775 → 146223 に変化（差し替えの可能性）
+- **戸田市DX推進補助金／2026年度（令和8年度）DX推進補助金チラシ**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/78757.pdf
+  - サイズが 16775 → 152562 に変化（差し替えの可能性）
+- **戸田市DX推進補助金／経営計画書兼補助対象事業計画書**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/79249.doc
+  - サイズが 16775 → 74752 に変化（差し替えの可能性）
+- **戸田市DX推進補助金／口座振込払依頼書（法人）**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/79815.docx
+  - サイズが 16775 → 21613 に変化（差し替えの可能性）
+- **戸田市DX推進補助金／口座振込払依頼書（個人）**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/79816.docx
+  - サイズが 16775 → 22001 に変化（差し替えの可能性）
+- **戸田市DX推進補助金／口座振込払依頼書（記入例）（法人・個人事業主）**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/79817.pdf
+  - サイズが 16775 → 808138 に変化（差し替えの可能性）
+- **戸田市DX推進補助金／1.交付申請時 記入例**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/80680.pdf
+  - サイズが 16775 → 93449 に変化（差し替えの可能性）
+- **戸田市DX推進補助金／&nbsp;経費明細表**
+  - https://www.city.toda.saitama.jp/uploaded/attachment/81664.xlsx
+  - サイズが 16775 → 23992 に変化（差し替えの可能性）
+
 ## 🟡 自動確認を拒否（目視が要る）
 
 - **新規ビジネスチャレンジ補助事業（練馬区）**
   - https://nerima-idc.or.jp/bsc/yuushi/hojokin.html#challenge
-  - HTTP 403（自動アクセスを拒否。目視で確認が要る）
+  - HTTP 403（自動アクセスを拒否）。2026-11-30 14:31 には開けていた。経路の問題かページの消滅か、目視で確認が要る
 - **（出典・参考リンク）**
   - https://so-labo.co.jp/hojyokin/jizokuka/basic/736/
   - HTTP 403（自動アクセスを拒否）。2026-11-16 13:07 には開けていた。経路の問題かページの消滅か、目視で確認が要る
+- **（出典・参考リンク）**
+  - https://www.nta.go.jp/law/tsutatsu/kihon/hojin/10/10_02.htm
+  - HTTP 403（自動アクセスを拒否。目視で確認が要る）
+- **（出典・参考リンク）**
+  - https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2202.htm
+  - HTTP 403（自動アクセスを拒否。目視で確認が要る）
+
+## 🟡 接続できない（目視が要る）
+
+- **デジタル技術活用推進助成・ソフトウェア（品川区）／デジタル技術活用推進助成・ソフトウェア（品川区）／品川区DX推進事業 公式ページ**
+  - https://shinagawa-dx-digital.com/digital_subsidy/
+  - ConnectTimeout: HTTPSConnectionPool(host='shinagawa-dx-digital.com', port=443): Max retries exceeded with url: /digital_subsidy/ (Caused
+- **デジタル技術活用推進助成・ソフトウェア（品川区）／提出書類チェックシート**
+  - https://shinagawa-dx-digital.com/wp-content/uploads/2026/04/99-提出書類チェックシート-1.docx
+  - ConnectTimeout: HTTPSConnectionPool(host='shinagawa-dx-digital.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/
+- **デジタル技術活用推進助成・ソフトウェア（品川区）／誓約書**
+  - https://shinagawa-dx-digital.com/wp-content/uploads/2026/04/99-誓約書（R8デジタルソフト助成）.docx
+  - ConnectTimeout: HTTPSConnectionPool(host='shinagawa-dx-digital.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/
+- **デジタル技術活用推進助成・ソフトウェア（品川区）／第1号様式 交付申請書**
+  - https://shinagawa-dx-digital.com/wp-content/uploads/2026/04/第1号様式-交付申請書-1.doc
+  - ConnectTimeout: HTTPSConnectionPool(host='shinagawa-dx-digital.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/
+- **デジタル技術活用推進助成・ソフトウェア（品川区）／第1号様式（別紙）実施計画書**
+  - https://shinagawa-dx-digital.com/wp-content/uploads/2026/04/第1号様式（別紙）-実施計画書-1.doc
+  - ConnectTimeout: HTTPSConnectionPool(host='shinagawa-dx-digital.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/
+- **デジタル技術活用推進助成・ソフトウェア（品川区）／募集要項**
+  - https://shinagawa-dx-digital.com/wp-content/uploads/2026/05/R8-bosyuyoko_DIGITAL_SUBSIDY_SOFT_0527.pdf
+  - ConnectTimeout: HTTPSConnectionPool(host='shinagawa-dx-digital.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/
+- **デジタル技術活用推進助成・ソフトウェア（品川区）／第1号様式（別紙）資金計画等（ソフトウェア）**
+  - https://shinagawa-dx-digital.com/wp-content/uploads/2026/05/第1号様式（別紙）-資金計画等（ソフトウェア）_0528.xls
+  - ConnectTimeout: HTTPSConnectionPool(host='shinagawa-dx-digital.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/
 
 ---
 
