@@ -1,8 +1,8 @@
 # 掲載サイズと実物の突き合わせ
 
 - 対象：**1016件**（size 表記のある書類）
-- 実測が台帳に無く判定できないもの：**12件**
-- ズレ：**14件**
+- 実測が台帳に無く判定できないもの：**6件**
+- ズレ：**17件**
 
 ## 表記が実物と違うもの
 
@@ -18,6 +18,8 @@
   - https://www.city.edogawa.tokyo.jp/documents/23284/r8_dx_chirashi.pdf
 - 掲載 **728KB** → 実物 **265KB**
   - https://www.city.edogawa.tokyo.jp/documents/23284/r8_dx_boshuyoko.pdf
+- 掲載 **420KB** → 実物 **11KB**
+  - https://www.city.fujimi.saitama.jp/60jigyo/06sangyou/syoukou/jigyousya-sien/tyusyoukigyoutyarenz.files/R8panfu2.pdf
 - 掲載 **1.1MB** → 実物 **888KB**
   - https://www.city.kawasaki.jp/280/cmsfiles/contents/0000186/186427/youryou.pdf
 - 掲載 **223KB** → 実物 **12KB**
@@ -32,6 +34,10 @@
   - https://www.city.tokorozawa.saitama.jp/kurashi/shigotojyoho/sangyo/kogyo/toshigatasangyo.files/R8youryou_zenki.docx
 - 掲載 **43KB** → 実物 **12KB**
   - https://www.pref.tochigi.lg.jp/f06/documents/y7_joukyouhoukokusyo_chinagekankyouseibihojokin.docx
+- 掲載 **21KB** → 実物 **11KB**
+  - https://www.city.fujimi.saitama.jp/60jigyo/06sangyou/syoukou/jigyousya-sien/tyusyoukigyoutyarenz.files/R7-5tyuusihaisishouninsinsei.docx
+- 掲載 **21KB** → 実物 **11KB**
+  - https://www.city.fujimi.saitama.jp/60jigyo/06sangyou/syoukou/jigyousya-sien/tyusyoukigyoutyarenz.files/R7-4henkoushounin.docx
 - 掲載 **14KB** → 実物 **8KB**
   - https://www.pref.kanagawa.jp/documents/128140/r7_y2-2.xlsx
 
