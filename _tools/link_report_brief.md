@@ -1,12 +1,12 @@
 # リンク確認レポート
 
-- 確認時刻：**2026-12-21 12:27**（JST）
+- 確認時刻：**2026-12-28 13:08**（JST）
 - 確認したURL：**1166件**
 - 出所：各URLへの実アクセス（HEAD、拒否された場合のみGET）
 
 ## 集計
 
-🔴 リンク切れ（要修正） **16件**／🔴 前は開けたのに開けなくなった（要修正） **1件**／🔴 ファイルの種類が変わった（要確認） **1件**／🟡 自動確認を拒否（目視が要る） **2件**／✅ 変化なし **1146件**
+🔴 リンク切れ（要修正） **32件**／🔴 前は開けたのに開けなくなった（要修正） **1件**／🔴 ファイルの種類が変わった（要確認） **1件**／🟠 中身が差し替わった可能性（最新版か確認） **1件**／🟡 自動確認を拒否（目視が要る） **2件**／✅ 変化なし **1129件**
 
 ## 🔴 リンク切れ（要修正）
 
@@ -21,6 +21,54 @@
   - HTTP 404（ページが無い）
 - **富士見市中小企業チャレンジ支援事業補助金／令和8年度中小企業チャレンジ支援事業補助金パンフレット**
   - https://www.city.fujimi.saitama.jp/60jigyo/06sangyou/syoukou/jigyousya-sien/tyusyoukigyoutyarenz.files/R8panfu2.pdf
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／東松山市がんばる中小企業等応援補助金／東松山市 公式ページ**
+  - https://www.city.higashimatsuyama.lg.jp/soshiki/18/1571.html
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／東松山市がんばる中小企業等応援補助金 募集要項**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/14597.pdf
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／補助金交付申請書(様式第1号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2020.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／事業計画書【経常利益・付加価値額】(様式第2号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2021.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／事業計画書【給与支給総額・付加価値額】(様式第2号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2022.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／経費内訳書(様式第3号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2023.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／事業者概要書(様式第4号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2024.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／変更承認申請書(様式第6号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2025.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／実績報告書(様式第8号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2026.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／事業報告書(様式第9号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2027.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／経費内訳報告書(様式第10号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2028.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／請求書(様式第12号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2029.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／状況報告書【経常利益・付加価値額】(様式第13号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2030.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／状況報告書【給与支給総額・付加価値額】(様式第13号)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2031.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／事業中止(廃止)承認申請書(任意書式)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2032.docx
+  - HTTP 404（ページが無い）
+- **東松山市がんばる中小企業等応援補助金／財産処分承認申請書(任意書式)**
+  - https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/2033.docx
   - HTTP 404（ページが無い）
 - **所沢市都市型産業等育成補助金／周知用チラシ**
   - https://www.city.tokorozawa.saitama.jp/kurashi/shigotojyoho/sangyo/kogyo/toshigatasangyo.files/R8chirashi_zenki.pdf
@@ -70,6 +118,12 @@
 - **観光地・観光産業における省力化投資補助事業（観光庁）／特定施設一覧**
   - https://kanko-jinzai.go.jp/wp-content/uploads/2026/06/R8_tokutei_shisetsu.pdf
   - PDF のはずが Content-Type が text/html
+
+## 🟠 中身が差し替わった可能性（最新版か確認）
+
+- **デジタル化・AI導入補助金2026（旧IT導入補助金／通常枠）／事業実績報告マニュアル**
+  - https://it-shien.smrj.go.jp/pdf/it2026_manual_jisseki.pdf
+  - サイズが 11190507 → 11027547 に変化（差し替えの可能性）
 
 ## 🟡 自動確認を拒否（目視が要る）
 
